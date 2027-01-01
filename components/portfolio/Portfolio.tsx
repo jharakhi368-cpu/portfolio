@@ -816,6 +816,64 @@ export default function Portfolio() {
           </div>
         </section>
 
+        <section className="pf-about" id="clipping" aria-labelledby="pf-clipping-title">
+          <div className="pf-about__top pf-mono" data-reveal="fade">
+            <span>Clipping / Content operations</span>
+            <span>Ongoing work — 2027</span>
+          </div>
+
+          <div className="pf-about__grid">
+            <div className="pf-about__headline">
+              <h2 id="pf-clipping-title" data-reveal="lines">
+                <span className="pf-t-line">
+                  <span className="pf-t-word">CLIPPING AND</span>
+                </span>
+                <span className="pf-t-line">
+                  <span className="pf-t-word">CONTENT</span>{' '}
+                  <span className="pf-t-word" style={{ '--word-delay': '80ms' } as CSSProperties}>
+                    <em>operations.</em>
+                  </span>
+                </span>
+              </h2>
+              <p className="pf-about__lead" data-reveal="fade" style={{ '--reveal-delay': '120ms' } as CSSProperties}>
+                Ongoing work, run as a system rather than a side task.
+              </p>
+            </div>
+
+            <div className="pf-about__copy">
+              <p data-reveal="fade">
+                <strong>GlobClips</strong> is my clipping operation and brand. I turn long-form content — podcasts,
+                YouTube videos, livestreams, interviews, creator and music content — into short-form clips for
+                Instagram Reels and similar platforms.
+              </p>
+              <p data-reveal="fade" style={{ '--reveal-delay': '90ms' } as CSSProperties}>
+                The work is campaign-based. I find campaigns on Whop, read the payout and content rules, and pick the
+                ones with real economics. I avoid generic clip-farm work.
+              </p>
+              <p data-reveal="fade" style={{ '--reveal-delay': '180ms' } as CSSProperties}>
+                I have worked with two payout models: a fixed pay per reel and RPM, revenue per 1,000 eligible views.
+                Total views and eligible views are not the same, and that difference matters.
+              </p>
+              <p data-reveal="fade" style={{ '--reveal-delay': '270ms' } as CSSProperties}>
+                I build and run meme and music pages under their own names, bios and logos, as independent channels. I
+                prefer these to fan pages.
+              </p>
+              <p data-reveal="fade" style={{ '--reveal-delay': '360ms' } as CSSProperties}>
+                I have coordinated about nine experienced clippers, split across campaign sourcing, production,
+                distribution, management and payout tracking.
+              </p>
+              <p data-reveal="fade" style={{ '--reveal-delay': '450ms' } as CSSProperties}>
+                I prefer tools over manual editing. <strong>Reelay</strong> is the content operations tool I built for
+                TikTok-to-Instagram distribution: link and file submissions, a queue, scheduling, publishing tracking,
+                monitoring and alerts.
+              </p>
+              <p data-reveal="fade" style={{ '--reveal-delay': '540ms' } as CSSProperties}>
+                The direction is from solo clipping to a structured agency and an automated media operation.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section className="pf-building" id="building" aria-labelledby="pf-building-title">
           <div className="pf-building__top pf-mono" data-reveal="fade">
             <span>03 / What I&rsquo;m thinking about lately</span>
