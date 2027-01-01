@@ -1,0 +1,11 @@
+node_modules
+*.tsbuildinfo
+.next
+out
+.env
+.env.local
+.DS_Store
+*.log
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
