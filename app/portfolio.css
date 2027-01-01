@@ -2021,21 +2021,27 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
   transform: translate3d(0, var(--py, 0px), 0);
 }
 
-/* Desktop hero: size to content instead of a full viewport, so tall windows
-   do not leave a dead black gap above the headline. */
+/* Desktop hero: adopt the mobile stacked composition (description under the
+   headline, full-height hero) while keeping desktop type sizes and nav. */
 @media (min-width: 761px) {
-  .pf-hero {
-    min-height: auto;
+  .pf-hero__aside {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    max-width: 360px;
+    gap: 13px;
+    margin-top: clamp(22px, 4vh, 42px);
   }
-  .pf-hero__frame {
-    padding-top: 96px;
-    padding-bottom: 24px;
+  .pf-hero__rule {
+    width: 46px;
   }
-  .pf-hero__body {
-    flex: 0 0 auto;
-    justify-content: flex-start;
-    min-height: clamp(260px, 30vh, 420px);
-    padding: clamp(12px, 2vh, 24px) 0;
+  .pf-hero__foot {
+    grid-template-columns: 1fr auto;
+    padding-top: 14px;
+  }
+  .pf-hero__foot-end {
+    display: none;
   }
 }
 
