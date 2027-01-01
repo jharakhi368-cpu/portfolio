@@ -685,7 +685,7 @@ export default function Portfolio() {
 
           <div className="pf-hero__frame">
             <div className="pf-hero__issue">
-              <p className="pf-mono pf-hero__fade" style={{ '--delay': '1000ms' } as CSSProperties}>
+              <p className="pf-mono pf-hero__fade" style={{ '--delay': '780ms' } as CSSProperties}>
                 Portfolio — Vol. 01
                 <br />
                 Independent entrepreneur &amp; digital builder
@@ -700,24 +700,24 @@ export default function Portfolio() {
               >
                 <span className="pf-hero__line pf-hero__line--1" aria-hidden="true">
                   <span className="pf-hero__line-in">
-                    <Chars text="BUSINESS." base={640} />
+                    <Chars text="BUSINESS." base={500} />
                   </span>
                 </span>
                 <span className="pf-hero__line pf-hero__line--2" aria-hidden="true">
                   <span className="pf-hero__line-in">
-                    <Chars text="TECHNOLOGY." base={760} />
+                    <Chars text="TECHNOLOGY." base={620} />
                   </span>
                 </span>
                 <span className="pf-hero__line pf-hero__line--3" aria-hidden="true">
                   <span className="pf-hero__line-in">
-                    <Chars text="THINGS BUILT." base={880} accentFrom={7} />
+                    <Chars text="THINGS BUILT." base={740} accentFrom={7} />
                   </span>
                 </span>
               </h1>
 
               <div className="pf-hero__aside">
                 <span className="pf-hero__rule" aria-hidden="true" />
-                <p className="pf-hero__desc pf-hero__fade" style={{ '--delay': '1060ms' } as CSSProperties}>
+                <p className="pf-hero__desc pf-hero__fade" style={{ '--delay': '840ms' } as CSSProperties}>
                   <strong>I&rsquo;m Avinash.</strong> I build digital products and continue to develop my clipping business
                   and digital content operations, working across the business and technical sides of each.
                 </p>
@@ -725,13 +725,13 @@ export default function Portfolio() {
             </div>
 
             <div className="pf-hero__foot">
-              <span className="pf-mono pf-hero__fade" style={{ '--delay': '1100ms' } as CSSProperties}>
+              <span className="pf-mono pf-hero__fade" style={{ '--delay': '880ms' } as CSSProperties}>
                 Scroll to explore
               </span>
 
               <a
                 className="pf-scroll pf-hero__fade"
-                style={{ '--delay': '1120ms' } as CSSProperties}
+                style={{ '--delay': '900ms' } as CSSProperties}
                 href="#about"
                 aria-label="Scroll to about"
                 data-magnetic
@@ -743,7 +743,7 @@ export default function Portfolio() {
 
               <span
                 className="pf-mono pf-hero__fade pf-hero__foot-end"
-                style={{ '--delay': '900ms' } as CSSProperties}
+                style={{ '--delay': '760ms' } as CSSProperties}
               >
                 Business · Technology · Things built
               </span>

@@ -187,6 +187,27 @@ html.pf-menu-open body {
   outline-offset: 4px;
 }
 
+/* Press feedback: a tiny scale on activation, transform only, short. */
+.pf a:active,
+.pf a:hover:active,
+.pf button:active,
+.pf button:hover:active,
+.pf [role='button']:active,
+.pf [role='button']:hover:active {
+  transform: scale(0.985);
+}
+.pf a:active,
+.pf button:active {
+  transition: transform 0.12s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf a:active,
+  .pf button:active,
+  .pf [role='button']:active {
+    transform: none;
+  }
+}
+
 .pf-mono {
   margin: 0;
   font-family: var(--pf-mono);
@@ -1940,7 +1961,7 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
   align-items: start;
   padding: clamp(22px, 2.4vw, 32px) 0 clamp(22px, 2.4vw, 32px) var(--indent, 0%);
   border-bottom: 1px solid var(--pf-line-soft);
-  transition: padding-left 0.45s var(--pf-ease);
+  transition: transform 0.32s var(--pf-ease);
 }
 .pf-build__no {
   padding-top: 9px;
@@ -2528,7 +2549,7 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
   }
 
   .pf-build__item:hover {
-    padding-left: 0;
+    transform: none;
   }
 
   .pf-build__tag {
@@ -3484,11 +3505,10 @@ html.pf-has-cursor button {
   height: 34px;
   border: 1px solid rgba(243, 240, 233, 0.55);
   border-radius: 50%;
-  transition: width 0.25s ease, height 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  transform-origin: center;
 }
 .pf-cursor--ring.is-hover {
-  width: 58px;
-  height: 58px;
   border-color: var(--pf-blue);
   background: rgba(133, 168, 198, 0.08);
 }
@@ -3612,7 +3632,7 @@ html.pf-has-cursor button {
   width: 100%;
 }
 .pf-build--thinking .pf-build__item:hover {
-  padding-left: clamp(10px, 1.4vw, 20px);
+  transform: translate3d(clamp(8px, 1.2vw, 14px), 0, 0);
 }
 .pf-build--thinking .pf-build__no {
   padding-top: 0;
@@ -3679,7 +3699,7 @@ html.pf-has-cursor button {
 
 @media (prefers-reduced-motion: reduce) {
   .pf-build--thinking .pf-build__item:hover {
-    padding-left: 0;
+    transform: none;
   }
 }
 
@@ -3691,7 +3711,7 @@ html.pf-has-cursor button {
   }
 
   .pf-build--thinking .pf-build__item:hover {
-    padding-left: 0;
+    transform: none;
   }
 
   .pf-build--thinking .pf-build__no {
