@@ -2030,7 +2030,7 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
     padding-left: 0;
   }
   .pf-hero__body {
-    justify-content: flex-start;
+    justify-content: center;
   }
   .pf-hero__aside {
     position: relative;
