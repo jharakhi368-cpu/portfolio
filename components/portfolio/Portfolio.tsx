@@ -859,7 +859,7 @@ export default function Portfolio() {
                 prefer these to fan pages.
               </p>
               <p data-reveal="fade" style={{ '--reveal-delay': '360ms' } as CSSProperties}>
-                I have coordinated about nine experienced clippers, split across campaign sourcing, production,
+                I have coordinated about 90 experienced clippers, split across campaign sourcing, production,
                 distribution, management and payout tracking.
               </p>
               <p data-reveal="fade" style={{ '--reveal-delay': '450ms' } as CSSProperties}>
