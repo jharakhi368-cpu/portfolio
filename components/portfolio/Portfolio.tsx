@@ -785,14 +785,14 @@ export default function Portfolio() {
           </div>
 
           <div className="pf-about__lower">
-            <div className="pf-identity" data-reveal="mask" aria-hidden="true">
-              <span className="pf-identity__mark">
+            <div className="pf-identity" data-reveal="identity" aria-hidden="true">
+              <span className="pf-identity__mark" data-reveal="rise" style={{ '--reveal-delay': '0ms' } as CSSProperties}>
                 AV<i>.</i>
               </span>
               <div className="pf-identity__meta pf-mono">
-                <strong>Avinash</strong>
-                <span>Entrepreneur · Builder</span>
-                <span className="pf-identity__note">Independent work / 2027</span>
+                <strong data-reveal="fade" style={{ '--reveal-delay': '80ms' } as CSSProperties}>Avinash</strong>
+                <span data-reveal="fade" style={{ '--reveal-delay': '160ms' } as CSSProperties}>Entrepreneur · Builder</span>
+                <span className="pf-identity__note" data-reveal="fade" style={{ '--reveal-delay': '240ms' } as CSSProperties}>Independent work / 2027</span>
               </div>
             </div>
 
@@ -949,9 +949,6 @@ export default function Portfolio() {
         <Experience />
 
         <section className="pf-contact" id="contact" aria-labelledby="pf-contact-title">
-          <span className="pf-contact__mark" aria-hidden="true" data-parallax="0.08">
-            AV.
-          </span>
           <div className="pf-contact__top pf-mono" data-reveal="fade">
             <span>06 / Contact</span>
           </div>

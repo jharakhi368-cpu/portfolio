@@ -1276,9 +1276,41 @@ html.pf-js [data-reveal='lines'].is-inview .pf-t-word {
   line-height: 0.8;
   letter-spacing: -0.01em;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(243, 240, 233, 0.12);
+  -webkit-text-stroke: 1px rgba(133, 168, 198, 0.55);
+  text-shadow: 0 0 28px rgba(133, 168, 198, 0.45);
   white-space: nowrap;
   pointer-events: none;
+  transition: -webkit-text-stroke-color 200ms ease-out, text-shadow 200ms ease-out;
+}
+html.pf-js .pf-identity::after {
+  opacity: 0;
+  transform: translate3d(60px, 0, 0);
+}
+html.pf-js .pf-identity.is-inview::after {
+  animation:
+    pf-id-slide 0.7s var(--pf-ease) both,
+    pf-id-drift 14s 0.7s ease-in-out infinite;
+}
+.pf-identity:hover::after {
+  -webkit-text-stroke-color: #85a8c6;
+  text-shadow: 0 0 32px rgba(133, 168, 198, 0.6);
+}
+@keyframes pf-id-slide {
+  from { opacity: 0; transform: translate3d(60px, 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes pf-id-drift {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(4px, -2px, 0); }
+}
+@media (hover: hover) {
+  .pf-identity:hover .pf-identity__mark i {
+    animation: pf-id-blink 0.9s step-end infinite;
+  }
+}
+@keyframes pf-id-blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
 }
 .pf-identity__mark {
   position: relative;
@@ -1921,24 +1953,6 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
   background: var(--pf-line);
 }
 
-/* Closing mark */
-
-.pf-contact__mark {
-  position: absolute;
-  right: -0.04em;
-  bottom: -0.16em;
-  z-index: 0;
-  font-family: var(--pf-display);
-  font-size: clamp(16rem, 46vw, 46rem);
-  line-height: 0.74;
-  letter-spacing: -0.02em;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(243, 240, 233, 0.095);
-  pointer-events: none;
-  user-select: none;
-  transform: translate3d(0, var(--py, 0px), 0);
-}
-
 /* Desktop hero: adopt the mobile stacked composition (description under the
    headline, full-height hero) while keeping desktop type sizes and nav. */
 @media (min-width: 761px) {
@@ -2579,8 +2593,10 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
     filter: none !important;
   }
 
-  .pf-contact__mark {
+  .pf-identity::after {
+    opacity: 1 !important;
     transform: none !important;
+    animation: none !important;
   }
 }
 
