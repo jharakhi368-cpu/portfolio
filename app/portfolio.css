@@ -2021,6 +2021,24 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
   transform: translate3d(0, var(--py, 0px), 0);
 }
 
+/* Desktop hero: size to content instead of a full viewport, so tall windows
+   do not leave a dead black gap above the headline. */
+@media (min-width: 761px) {
+  .pf-hero {
+    min-height: auto;
+  }
+  .pf-hero__frame {
+    padding-top: 96px;
+    padding-bottom: 24px;
+  }
+  .pf-hero__body {
+    flex: 0 0 auto;
+    justify-content: flex-start;
+    min-height: clamp(260px, 30vh, 420px);
+    padding: clamp(12px, 2vh, 24px) 0;
+  }
+}
+
 /* ==========================================================================
    Responsive
    ========================================================================== */
