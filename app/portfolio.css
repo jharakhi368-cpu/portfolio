@@ -2024,6 +2024,11 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
 /* Desktop hero: adopt the mobile stacked composition (description under the
    headline, full-height hero) while keeping desktop type sizes and nav. */
 @media (min-width: 761px) {
+  .pf-hero__line--1,
+  .pf-hero__line--2,
+  .pf-hero__line--3 {
+    padding-left: 0;
+  }
   .pf-hero__body {
     justify-content: flex-start;
   }
