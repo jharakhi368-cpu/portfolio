@@ -38,30 +38,44 @@ button {
 }
 
 @font-face {
-  font-family: 'Instrument Serif';
-  src: url('/fonts/portfolio/InstrumentSerif-Regular.ttf') format('truetype');
+  font-family: 'Anton';
+  src: url('/fonts/portfolio/Anton-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Instrument Serif';
-  src: url('/fonts/portfolio/InstrumentSerif-Italic.ttf') format('truetype');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('/fonts/portfolio/IBMPlexMono-Regular.ttf') format('truetype');
+  font-family: 'Poppins';
+  src: url('/fonts/portfolio/Poppins-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'IBM Plex Mono';
-  src: url('/fonts/portfolio/IBMPlexMono-Medium.ttf') format('truetype');
+  font-family: 'Poppins';
+  src: url('/fonts/portfolio/Poppins-Medium.ttf') format('truetype');
   font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/portfolio/Poppins-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/portfolio/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/portfolio/Poppins-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
   font-style: normal;
   font-display: swap;
 }
@@ -99,10 +113,10 @@ html.pf-menu-open body {
   --pf-blue-deep: #334c60;
   --pf-line: rgba(243, 240, 233, 0.16);
   --pf-line-soft: rgba(243, 240, 233, 0.085);
-  --pf-display: var(--font-display, 'Space Grotesk'), 'Space Grotesk', 'Anton', Impact, 'Arial Narrow', sans-serif;
-  --pf-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
-  --pf-mono: var(--font-mono, 'IBM Plex Mono'), 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
-  --pf-body: var(--font-body, 'Instrument Sans'), 'Instrument Sans', 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --pf-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --pf-serif: 'Anton', Georgia, 'Times New Roman', serif;
+  --pf-mono: 'Poppins', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --pf-body: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --pf-pad: clamp(20px, 3.2vw, 52px);
 
   /* Motion: one easing and a small set of durations for the whole page. */
