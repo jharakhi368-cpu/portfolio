@@ -1266,6 +1266,20 @@ html.pf-js [data-reveal='lines'].is-inview .pf-t-word {
   border: 1px solid var(--pf-line);
   background: #0c0e0f;
 }
+.pf-identity::after {
+  content: 'AVINASH';
+  position: absolute;
+  right: -0.04em;
+  bottom: -0.14em;
+  font-family: var(--pf-display);
+  font-size: clamp(5rem, 13vw, 11rem);
+  line-height: 0.8;
+  letter-spacing: -0.01em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(243, 240, 233, 0.12);
+  white-space: nowrap;
+  pointer-events: none;
+}
 .pf-identity__mark {
   position: relative;
   z-index: 1;
@@ -1905,6 +1919,24 @@ html.pf-js .pf-featured__visual[data-reveal='mask'].is-inview {
   flex: 1;
   height: 1px;
   background: var(--pf-line);
+}
+
+/* Closing mark */
+
+.pf-contact__mark {
+  position: absolute;
+  right: -0.04em;
+  bottom: -0.16em;
+  z-index: 0;
+  font-family: var(--pf-display);
+  font-size: clamp(16rem, 46vw, 46rem);
+  line-height: 0.74;
+  letter-spacing: -0.02em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(243, 240, 233, 0.095);
+  pointer-events: none;
+  user-select: none;
+  transform: translate3d(0, var(--py, 0px), 0);
 }
 
 /* Desktop hero: adopt the mobile stacked composition (description under the

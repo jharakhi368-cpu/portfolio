@@ -949,6 +949,9 @@ export default function Portfolio() {
         <Experience />
 
         <section className="pf-contact" id="contact" aria-labelledby="pf-contact-title">
+          <span className="pf-contact__mark" aria-hidden="true" data-parallax="0.08">
+            AV.
+          </span>
           <div className="pf-contact__top pf-mono" data-reveal="fade">
             <span>06 / Contact</span>
           </div>
