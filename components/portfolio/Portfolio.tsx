@@ -554,7 +554,6 @@ export default function Portfolio() {
         </div>
       )}
 
-      <div className="pf-grain" aria-hidden="true" />
       <RelayField />
       <div className="pf-progress" aria-hidden="true">
         <span style={{ transform: `scaleX(${scrollProgress})` }} />
@@ -677,11 +676,6 @@ export default function Portfolio() {
       <main id="main">
         <section className="pf-hero" id="hero" aria-labelledby="pf-hero-title">
           <RippleField />
-          <div className="pf-hero__ambient" aria-hidden="true" />
-          <span className="pf-hero__crop pf-hero__crop--tl" aria-hidden="true" />
-          <span className="pf-hero__crop pf-hero__crop--tr" aria-hidden="true" />
-          <span className="pf-hero__crop pf-hero__crop--bl" aria-hidden="true" />
-          <span className="pf-hero__crop pf-hero__crop--br" aria-hidden="true" />
 
           <div className="pf-hero__frame">
             <div className="pf-hero__issue">
@@ -955,9 +949,6 @@ export default function Portfolio() {
         <Experience />
 
         <section className="pf-contact" id="contact" aria-labelledby="pf-contact-title">
-          <span className="pf-contact__mark" aria-hidden="true" data-parallax="0.08">
-            AV.
-          </span>
           <div className="pf-contact__top pf-mono" data-reveal="fade">
             <span>06 / Contact</span>
           </div>
