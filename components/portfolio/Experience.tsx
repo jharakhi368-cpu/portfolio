@@ -439,7 +439,7 @@ export default function Experience() {
           <div className="pf-xp__metric" data-reveal="fade" style={{ '--reveal-delay': '140ms' } as CSSProperties}>
             <span className="pf-xp__metric-no">Metric / 02</span>
             <span className="pf-xp__metric-value">
-              <AnimatedNumber value={185} suffix="m+" />
+              <AnimatedNumber value={975} suffix="m+" />
             </span>
             <span className="pf-xp__metric-label">Views delivered</span>
             <MetricGraphic kind="views" />
